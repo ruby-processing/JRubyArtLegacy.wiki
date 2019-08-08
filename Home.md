@@ -25,7 +25,7 @@ Typical linux version
 ```bash
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.3.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.3.6
+PROCESSING_ROOT: /home/tux/processing-3.3.7 # or 3.5.3
 sketchbook_path: /home/tux/sketchbook3
 # JRUBY: false
 ```
@@ -42,8 +42,8 @@ warning: if you used homebrew to install processing prefix /Application with you
 Steps
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.4.1.gem
- k9 --install # Downloads and install jruby-complete-9.1.12.0
+ gem install --local jruby_art-1.7.0.gem
+ k9 --install # Downloads and install jruby-complete-9.2.7.0
 ```
 Create sketches from built in templates
 ```bash
