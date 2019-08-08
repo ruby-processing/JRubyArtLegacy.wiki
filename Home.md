@@ -15,7 +15,7 @@ rake
 Regular Minitests tests (ideally need an installed jruby) but should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
 Optional Configuration ( but required for installation )
 
-You should install processing and the video library independently  furthermore the sketch tests will not run without them and a valid config.yml. You probably also want to install want to install jruby-9.1.12.0), but in case you don't add JRUBY: 'false' to config.yml.
+You should install processing and the video library independently  furthermore the sketch tests will not run without them and a valid config.yml. You probably also want to install want to install jruby-9.2.7.0), but in case you don't add JRUBY: 'false' to config.yml.
 
 NB: You will need to edit the pom.rb properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
