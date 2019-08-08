@@ -9,8 +9,9 @@ Install maven (ruby-2.3+ or better is assumed to be installed)
 jdk1.8.0_131+ can be openjdk with OpenJFX a separate download works on ArchLinux
 ```bash
 cd JRubyArtLegacy
-```
+
 rake
+```
 
 Regular Minitests tests (ideally need an installed jruby) but should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
 Optional Configuration ( but required for installation )
