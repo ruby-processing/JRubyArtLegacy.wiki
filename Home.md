@@ -6,7 +6,7 @@ Install maven (ruby-2.3+ or better is assumed to be installed)
 
 `maven-3.3.9`
 
-jdk1.8.0_131+ can be openjdk with OpenJFX a separate download works on ArchLinux
+jdk1.8.0_222+ can be openjdk with OpenJFX a separate download works on ArchLinux
 ```bash
 cd JRubyArtLegacy
 
@@ -44,7 +44,7 @@ Steps
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.7.0.gem
- k9 --install # Downloads and install jruby-complete-9.2.7.0
+ k9 --install # Downloads and install jruby-complete-9.2.8.0
 ```
 Create sketches from built in templates
 ```bash
